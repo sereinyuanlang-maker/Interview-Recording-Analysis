@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment variables (contains sensitive data)
+.env
+
+# Uploaded files and audio outputs
+interview_voice_project/uploaded_files/
+interview_voice_project/voice/
+interview_voice_project/output/
+
+# Large model files
+*.pt
+*.bin
+*.onnx
+*.mdl
+*.msc
+*.mv
+
+# Generated files
+*.jpg
+*.png
+*.jpeg
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
