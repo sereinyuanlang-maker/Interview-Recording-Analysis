@@ -20,8 +20,8 @@ env/
 *.swo
 *~
 
-# Environment variables (contains sensitive data)
-.env
+# Environment variables
+# .env
 
 # Uploaded files and audio outputs
 interview_voice_project/uploaded_files/
